@@ -1,0 +1,44 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Build
+target/
+build/
+out/
+bin/
+
+# Maven
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Gradle
+.gradle/
+gradle/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Abacus AI metadata
+.abacus.donotdelete
